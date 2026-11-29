@@ -20,4 +20,6 @@ I created and maintained vibecoding scaffolding myself
 来源链接：Simon Willison 分析解构的 [Highlights from the Claude 4 system prompt](https://simonwillison.net/2025/May/25/claude-4-system-prompt/) 与 GitHub 社区公开的提示词库 [system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools)
 核心原文与机制：
 针对避免模型欺瞒（Reward Hacking / Sycophancy）的最新设计，官方系统提示词已彻底抛弃早期的粗暴训诫（如“严禁欺骗、严禁犯错”），全面转向“程序化动作定义”——例如要求模型*“遇到不确定项时客观声明边界，在完成严密核验前不给出肯定承诺”*。
+
+4. LLM有一个副作用，会让人感觉有想法就能让它做，尤其在等LLM处理任务的时候，觉得闲着也是闲着，多安排AI做一件事吧。这样很容易让人同时开五六七八件事做。但实际上注意力被分散，每件事的质量都被拉低。不如专注在两三件事上。并且着重强调纠正AI的表达方式, 采用针对ADHD表达的方式，减少人类的注意力消耗, 也减少LLM的幻觉发散, **不要被LLM带偏你的注意力**
 ####
